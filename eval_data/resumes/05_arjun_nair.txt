@@ -1,0 +1,11 @@
+Arjun Nair | arjun.nair@devmail.com | +91-9876543210
+
+Experience
+ML Engineer, VisionFlow | Jan 2023 - Present
+Trained object detection models using Python, PyTorch, OpenCV, and Docker on GCP.
+
+Education
+B.Tech ECE, 2018 - 2022
+
+Skills
+Python, PyTorch, OpenCV, Computer Vision, Machine Learning, Docker, GCP

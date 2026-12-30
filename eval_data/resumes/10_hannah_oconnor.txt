@@ -1,0 +1,12 @@
+Hannah O'Connor
+hannah.oconnor@dublin.dev
+
+Experience
+Senior Frontend Engineer, Emerald Apps | Feb 2024 - Present
+Building design systems with TypeScript, Svelte, Storybook, and CSS.
+
+Frontend Engineer, Kildare Tech | Feb 2021 - Jan 2024
+Worked with React, Next.js, Prisma, Supabase, and PostgreSQL.
+
+Skills
+TypeScript, React, Next.js, Svelte, Storybook, Prisma, Supabase, PostgreSQL, CSS, Git

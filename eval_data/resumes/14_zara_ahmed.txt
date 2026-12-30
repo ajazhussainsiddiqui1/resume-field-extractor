@@ -1,0 +1,9 @@
+Zara Ahmed
+London, UK | github.com/zara-dev
+
+Experience
+Mobile Engineer, PocketBank | Jan 2022 - Dec 2024
+Shipped iOS and Android features in Swift, Kotlin, and REST API integrations.
+
+Skills
+Swift, Kotlin, REST API, Git, Jira

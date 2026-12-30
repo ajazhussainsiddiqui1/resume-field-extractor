@@ -1,0 +1,15 @@
+Marcus Chen
+m.chen@cloudbox.io
+
+Employment
+Engineering Lead, Streamline | 2022 - 2025
+Architected event pipelines in Scala, Spark, Kafka, and Elasticsearch on AWS.
+
+Software Engineer, DataCore | 2019 - 2021
+Built internal tooling using Python, Flask, and MongoDB.
+
+Education
+B.S. Computer Science, 2015 - 2019
+
+Skills
+Scala, Spark, Kafka, Elasticsearch, Python, Flask, MongoDB, AWS, Docker

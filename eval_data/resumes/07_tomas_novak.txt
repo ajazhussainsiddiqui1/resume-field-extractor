@@ -1,0 +1,11 @@
+Tomas Novak
+tomas.novak@workmail.cz
+
+Summary
+DevOps engineer with 6+ years of experience designing reliable cloud infrastructure on AWS and Azure.
+
+Technical Skills
+Terraform, Kubernetes, Docker, AWS, Azure, Linux, Bash, Jenkins, CI/CD, Git
+
+Education
+M.Sc. Informatics, 2015 - 2019

@@ -1,0 +1,12 @@
+Claire Dubois-Martin
+claire.dubois [at] example.fr
+
+Experience
+Senior Data Analyst, Lumiere Retail | Sep 2024 - Present
+Built executive reporting using SQL, Power BI, Python, and Excel.
+
+Data Analyst, MetroHealth | Sep 2020 - Aug 2024
+Analyzed claims datasets with Pandas, NumPy, and PostgreSQL.
+
+Skills
+SQL, Power BI, Python, Pandas, NumPy, PostgreSQL, Excel, Data Analysis

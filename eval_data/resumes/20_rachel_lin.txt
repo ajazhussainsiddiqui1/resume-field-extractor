@@ -1,0 +1,10 @@
+Senior Product Engineer
+Rachel Lin
+rachel.lin@studio.dev
+
+Experience
+Senior Product Engineer, CanvasHQ | Apr 2021 - Present
+Built collaborative web editors using TypeScript, React, Next.js, Node.js, and Redis.
+
+Skills
+TypeScript, React, Next.js, Node.js, Redis, PostgreSQL, Figma

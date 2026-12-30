@@ -1,0 +1,12 @@
+Lucas Mendes
+lucas.mendes@stats.br
+
+Experience
+Data Scientist, RioAnalytics | Jan 2023 - Present
+Built forecasting models in R and Python. Decided to go with lightweight APIs in Go for serving.
+
+Junior Data Scientist, CafeMetrics | Jan 2020 - Dec 2022
+Analyzed sales cohorts with R, SQL, Scikit-learn, and Tableau.
+
+Skills
+R, Go, Python, SQL, Scikit-learn, Tableau, Machine Learning, Data Analysis

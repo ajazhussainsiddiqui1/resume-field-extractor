@@ -1,0 +1,16 @@
+CV
+Sofia Rodriguez
+sofia.rodriguez@proton.me
+
+Professional Experience
+Full Stack Engineer, Verde Labs | 06/2021 - 12/2026
+Shipped web apps with TypeScript, React, Next.js, Node.js, and PostgreSQL.
+
+Frontend Developer, PixelCraft | 01/2018 - 05/2021
+Created responsive interfaces using JavaScript, Vue, HTML, and CSS.
+
+Education
+B.Sc. Software Engineering, 09/2014 - 05/2017
+
+Skills
+TypeScript, JavaScript, React, Next.js, Vue, Node.js, PostgreSQL, HTML, CSS, Git

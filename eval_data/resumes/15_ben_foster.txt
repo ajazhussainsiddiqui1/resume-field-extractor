@@ -1,0 +1,15 @@
+Ben Foster
+ben.foster@gmail.com
+
+Work History
+Senior SRE, Gridline | Mar 2023 - Current
+Managed Kubernetes clusters, Terraform modules, and CI/CD pipelines on GCP.
+
+Platform Engineer, NorthBay | Mar 2019 - Feb 2023
+Automated server provisioning with Python, Bash, Linux, and Docker.
+
+Academic Background
+B.Sc. Information Systems, 2015 - 2019
+
+Skills
+Kubernetes, Terraform, GCP, Python, Bash, Linux, Docker, CI/CD

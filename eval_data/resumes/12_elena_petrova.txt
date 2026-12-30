@@ -1,0 +1,13 @@
+Elena Petrova
+elena.petrova@ailabs.eu
+
+Experience
+Senior ML Scientist, DeepScale | Aug 2020 - Present
+Trained LLM inference pipelines using Python, PyTorch, CUDA, Triton, Ray, and MLflow.
+Deployed services on Kubernetes and AWS.
+
+Education
+Ph.D. Machine Learning, 2016 - 2020
+
+Skills
+Python, PyTorch, CUDA, Triton, Ray, MLflow, Deep Learning, Machine Learning, NLP, Kubernetes, AWS

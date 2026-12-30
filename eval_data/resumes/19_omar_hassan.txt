@@ -1,0 +1,12 @@
+Omar Hassan
+omar.hassan@cloudops.ae
+
+Experience
+Principal DevOps Engineer, DesertCloud | Nov 2020 to Present
+Owned AWS and Azure migrations using Terraform, Kubernetes, Docker, Jenkins, and Linux.
+
+Systems Engineer, TelcoNet | Nov 2017 – Oct 2020
+Maintained Bash automation, Python monitoring scripts, and Elasticsearch clusters.
+
+Skills
+AWS, Azure, Terraform, Kubernetes, Docker, Jenkins, Linux, Bash, Python, Elasticsearch

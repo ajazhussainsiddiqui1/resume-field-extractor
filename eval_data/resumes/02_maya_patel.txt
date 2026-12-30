@@ -1,0 +1,19 @@
+Maya Patel
+maya.patel@mail.org
+Austin, TX
+
+Experience
+Staff Engineer, Orbit Analytics | Mar 2021 - Present
+Leading ML platform work in Python, PyTorch, Airflow, and GCP.
+
+Freelance Consultant | Jan 2022 - Jun 2023
+Built internal analytics dashboards with SQL, Pandas, and Tableau.
+
+Data Engineer, Northstar Retail | Jun 2019 - Feb 2021
+Maintained ETL pipelines in Spark, Python, and BigQuery.
+
+Education
+M.S. Data Science, 2017 - 2019
+
+Skills
+Python, SQL, PyTorch, Pandas, Spark, Airflow, GCP, BigQuery, Tableau, Docker

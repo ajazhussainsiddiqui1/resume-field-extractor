@@ -1,0 +1,11 @@
+ANANYA SHARMA
+ananya.sharma@example.in
+
+Experience
+Frontend Engineer, BrightCart | Jul 2022 - Present
+Responsible for going from Figma mocks to production pages.
+Created reusable components in JavaScript, TypeScript, React, and CSS.
+Improved regular page loads with clean caching and REST API calls.
+
+Skills
+JavaScript, TypeScript, React, CSS, HTML, Figma, REST API, Git

@@ -1,0 +1,156 @@
+[
+  {
+    "file": "01_rahul_verma.txt",
+    "name": "Rahul Verma",
+    "email": "rahul.verma@example.com",
+    "total_years_experience": 7.4,
+    "skills": ["Python", "FastAPI", "Django", "PostgreSQL", "MySQL", "Redis", "Kafka", "AWS", "Docker", "Kubernetes", "GitHub Actions", "REST API", "Git", "Linux"]
+  },
+  {
+    "file": "02_maya_patel.txt",
+    "name": "Maya Patel",
+    "email": "maya.patel@mail.org",
+    "total_years_experience": 7.4,
+    "skills": ["Python", "SQL", "PyTorch", "Pandas", "Spark", "Airflow", "GCP", "BigQuery", "Tableau", "Docker"]
+  },
+  {
+    "file": "03_david_kim.txt",
+    "name": "David Kim",
+    "email": "david.kim@techmail.io",
+    "total_years_experience": 5.6,
+    "skills": ["Go", "Java", "Spring Boot", "gRPC", "PostgreSQL", "MySQL", "AWS", "Kubernetes", "Git"]
+  },
+  {
+    "file": "04_sofia_rodriguez.txt",
+    "name": "Sofia Rodriguez",
+    "email": "sofia.rodriguez@proton.me",
+    "total_years_experience": 8.8,
+    "skills": ["TypeScript", "JavaScript", "React", "Next.js", "Vue", "Node.js", "PostgreSQL", "HTML", "CSS", "Git"]
+  },
+  {
+    "file": "05_arjun_nair.txt",
+    "name": "Arjun Nair",
+    "email": "arjun.nair@devmail.com",
+    "total_years_experience": 3.9,
+    "skills": ["Python", "PyTorch", "OpenCV", "Computer Vision", "Machine Learning", "Docker", "GCP"]
+  },
+  {
+    "file": "06_claire_dubois.txt",
+    "name": "Claire Dubois-Martin",
+    "email": "claire.dubois@example.fr",
+    "total_years_experience": 6.2,
+    "skills": ["SQL", "Power BI", "Python", "Pandas", "NumPy", "PostgreSQL", "Excel", "Data Analysis"]
+  },
+  {
+    "file": "07_tomas_novak.txt",
+    "name": "Tomas Novak",
+    "email": "tomas.novak@workmail.cz",
+    "total_years_experience": 6.0,
+    "skills": ["Terraform", "Kubernetes", "Docker", "AWS", "Azure", "Linux", "Bash", "Jenkins", "CI/CD", "Git"]
+  },
+  {
+    "file": "08_ananya_sharma.txt",
+    "name": "Ananya Sharma",
+    "email": "ananya.sharma@example.in",
+    "total_years_experience": 4.4,
+    "skills": ["JavaScript", "TypeScript", "React", "CSS", "HTML", "Figma", "REST API", "Git"]
+  },
+  {
+    "file": "09_marcus_chen.txt",
+    "name": "Marcus Chen",
+    "email": "m.chen@cloudbox.io",
+    "total_years_experience": 6.8,
+    "skills": ["Scala", "Spark", "Kafka", "Elasticsearch", "Python", "Flask", "MongoDB", "AWS", "Docker"]
+  },
+  {
+    "file": "10_hannah_oconnor.txt",
+    "name": "Hannah O'Connor",
+    "email": "hannah.oconnor@dublin.dev",
+    "total_years_experience": 5.8,
+    "skills": ["TypeScript", "React", "Next.js", "Svelte", "Storybook", "Prisma", "Supabase", "PostgreSQL", "CSS", "Git"]
+  },
+  {
+    "file": "11_kiran_rao.txt",
+    "name": "Kiran Rao",
+    "email": "kiran.rao@hyderabad.dev",
+    "total_years_experience": 8.5,
+    "skills": ["Python", "FastAPI", "Celery", "Java", "Spring Boot", "PostgreSQL", "Redis", "Kafka", "Linux", "Docker"]
+  },
+  {
+    "file": "12_elena_petrova.txt",
+    "name": "Elena Petrova",
+    "email": "elena.petrova@ailabs.eu",
+    "total_years_experience": 6.3,
+    "skills": ["Python", "PyTorch", "CUDA", "Triton", "Ray", "MLflow", "Deep Learning", "Machine Learning", "NLP", "Kubernetes", "AWS"]
+  },
+  {
+    "file": "13_james_wright.txt",
+    "name": "James Wright",
+    "email": "j.wright@example.com",
+    "total_years_experience": 3.8,
+    "skills": ["TypeScript", "Node.js", "Express", "GraphQL", "MongoDB", "React", "Python", "GitHub Actions", "Git"]
+  },
+  {
+    "file": "14_zara_ahmed.txt",
+    "name": "Zara Ahmed",
+    "email": null,
+    "total_years_experience": 2.9,
+    "skills": ["Swift", "Kotlin", "REST API", "Git", "Jira"]
+  },
+  {
+    "file": "15_ben_foster.txt",
+    "name": "Ben Foster",
+    "email": "ben.foster@gmail.com",
+    "total_years_experience": 7.7,
+    "skills": ["Kubernetes", "Terraform", "GCP", "Python", "Bash", "Linux", "Docker", "CI/CD"]
+  },
+  {
+    "file": "16_meera_iyer.txt",
+    "name": "Meera Iyer",
+    "email": "meera.iyer@datateam.io",
+    "total_years_experience": 6.2,
+    "skills": ["SQL", "Python", "dbt", "Airflow", "Snowflake", "BigQuery", "Polars", "DuckDB", "Git"]
+  },
+  {
+    "file": "17_lucas_mendes.txt",
+    "name": "Lucas Mendes",
+    "email": "lucas.mendes@stats.br",
+    "total_years_experience": 6.8,
+    "skills": ["R", "Go", "Python", "SQL", "Scikit-learn", "Tableau", "Machine Learning", "Data Analysis"]
+  },
+  {
+    "file": "18_nina_kapoor.txt",
+    "name": "Nina Kapoor",
+    "email": "nina.kapoor@univ.edu",
+    "total_years_experience": 0.5,
+    "skills": ["Python", "Pandas", "NumPy", "SQL", "Excel", "Git"]
+  },
+  {
+    "file": "19_omar_hassan.txt",
+    "name": "Omar Hassan",
+    "email": "omar.hassan@cloudops.ae",
+    "total_years_experience": 9.0,
+    "skills": ["AWS", "Azure", "Terraform", "Kubernetes", "Docker", "Jenkins", "Linux", "Bash", "Python", "Elasticsearch"]
+  },
+  {
+    "file": "20_rachel_lin.txt",
+    "name": "Rachel Lin",
+    "email": "rachel.lin@studio.dev",
+    "total_years_experience": 5.7,
+    "skills": ["TypeScript", "React", "Next.js", "Node.js", "Redis", "PostgreSQL", "Figma"]
+  },
+  {
+    "file": "21_daniel_okonkwo.txt",
+    "name": "Daniel Okonkwo",
+    "email": "daniel.okonkwo@example.com",
+    "total_years_experience": 6.8,
+    "skills": ["Rust", "Ruby", "Rails", "PostgreSQL", "MySQL", "Redis", "Kafka", "Docker", "Git"]
+  },
+  {
+    "file": "22_yuki_tanaka.txt",
+    "name": "Yuki Tanaka",
+    "email": "yuki.tanaka@tokyo.jp",
+    "total_years_experience": 5.6,
+    "skills": ["Python", "PyTorch", "Hugging Face", "LangChain", "GCP", "Docker", "SQLite"]
+  }
+]

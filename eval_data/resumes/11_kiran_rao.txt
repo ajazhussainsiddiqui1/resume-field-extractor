@@ -1,0 +1,12 @@
+Name: Kiran Rao
+Email: kiran.rao@hyderabad.dev
+
+Experience
+Senior Backend Engineer, LedgerOne | May 2022 - Present
+Built APIs using Python, FastAPI, Celery, PostgreSQL, and Redis.
+
+Software Engineer, SwiftPay | May 2018 - Apr 2022
+Maintained Java, Spring Boot, and Kafka services on Linux.
+
+Skills
+Python, FastAPI, Celery, Java, Spring Boot, PostgreSQL, Redis, Kafka, Linux, Docker

@@ -1,0 +1,13 @@
+Daniel Okonkwo
+daniel.okonkwo@example.com
+Alt: d.okonkwo@alumni.edu
+
+Experience
+Backend Engineer, KoraPay | Jul 2023 - Present
+Built settlement services in Rust, PostgreSQL, Kafka, and Docker.
+
+Software Engineer, LagosTech | Jan 2020 - Jun 2023
+Developed APIs with Ruby, Rails, MySQL, and Redis.
+
+Skills
+Rust, Ruby, Rails, PostgreSQL, MySQL, Redis, Kafka, Docker, Git

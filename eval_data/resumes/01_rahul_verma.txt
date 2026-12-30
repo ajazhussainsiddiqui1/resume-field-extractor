@@ -1,0 +1,19 @@
+Rahul Verma
+rahul.verma@example.com | Bengaluru, India
+
+Summary
+Backend engineer focused on distributed APIs and reliability.
+
+Experience
+Senior Software Engineer, CloudScale | Jan 2022 - Present
+- Built REST API services using Python, FastAPI, PostgreSQL, and Redis on AWS.
+- Containerized deployments with Docker and Kubernetes via GitHub Actions.
+
+Software Engineer, PayGrid | Jun 2019 - Dec 2021
+- Maintained Django microservices backed by MySQL and Kafka.
+
+Education
+B.Tech in Computer Science, 2015 - 2019
+
+Skills
+Python, FastAPI, Django, PostgreSQL, MySQL, Redis, Kafka, AWS, Docker, Kubernetes, GitHub Actions, REST API, Git, Linux

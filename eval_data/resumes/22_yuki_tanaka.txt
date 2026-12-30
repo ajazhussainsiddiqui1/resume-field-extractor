@@ -1,0 +1,1 @@
+Yuki Tanaka (yuki.tanaka@tokyo.jp) is a machine learning engineer who has worked at Sakura AI from May 2021 - Present building NLP pipelines in Python, PyTorch, Hugging Face, and LangChain deployed on GCP with Docker and SQLite.

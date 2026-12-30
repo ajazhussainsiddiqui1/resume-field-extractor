@@ -1,0 +1,12 @@
+Nina Kapoor
+nina.kapoor@univ.edu
+
+Experience
+Data Science Intern, InsightCo | Jan 2026 - Jul 2026
+Cleaned customer feedback data using Python, Pandas, NumPy, and SQL.
+
+Education
+B.Tech Data Science, 2022 - 2026
+
+Skills
+Python, Pandas, NumPy, SQL, Excel, Git

@@ -1,0 +1,18 @@
+CONFIDENTIAL
+CURRICULUM VITAE
+
+DAVID KIM
+david.kim@techmail.io
+
+Work Experience
+Software Engineer, Harbor Systems | Apr 2024 - Present
+Developed backend services in Go, gRPC, PostgreSQL, and Kubernetes.
+
+Software Engineer, FinEdge | Jan 2019 - Dec 2021
+Built payment processing jobs in Java, Spring Boot, and MySQL on AWS.
+
+Education
+B.S. Computer Engineering, 2014 - 2018
+
+Technical Skills
+Go, Java, Spring Boot, gRPC, PostgreSQL, MySQL, AWS, Kubernetes, Git

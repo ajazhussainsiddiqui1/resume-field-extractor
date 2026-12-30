@@ -1,0 +1,9 @@
+Meera Iyer
+meera.iyer@datateam.io
+
+Experience
+Senior Data Engineer, FinPulse | Oct 2020 - Present
+Built lakehouse workflows using SQL, Python, dbt, Airflow, Snowflake, BigQuery, Polars, and DuckDB.
+
+Skills
+SQL, Python, dbt, Airflow, Snowflake, BigQuery, Polars, DuckDB, Git

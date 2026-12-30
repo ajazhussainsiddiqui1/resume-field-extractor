@@ -1,0 +1,18 @@
+James Wright
+j.wright@example.com
+
+Experience
+Software Engineer, BeaconTech | Jul 2023 - Present
+Built GraphQL APIs with Node.js, TypeScript, Express, and MongoDB.
+
+Software Intern, Harbor Labs | Jun 2022 - Aug 2022
+Automated QA scripts in Python and GitHub Actions.
+
+Software Intern, Harbor Labs | Jun 2021 - Aug 2021
+Built internal React forms.
+
+Education
+B.S. Computer Science, 2019 - 2023
+
+Skills
+TypeScript, Node.js, Express, GraphQL, MongoDB, React, Python, GitHub Actions, Git
